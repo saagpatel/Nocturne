@@ -29,3 +29,14 @@ dist-receipts/
 # Reproducible App Store captures (uploaded separately)
 screenshots/appstore/
 .build/shots/
+
+# Keys and signing files never belong in Git
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.p8
+*.key
+id_ed25519
+*.mobileprovision
